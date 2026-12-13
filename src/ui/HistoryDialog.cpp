@@ -89,7 +89,14 @@ void HistoryDialog::refreshHistory()
 
         QTableWidgetItem *statusItem = new QTableWidgetItem(rec.success ? tr("🟢 Success") : tr("🔴 Failed"));
         m_tableWidget->setItem(row, 3, statusItem);
-        m_tableWidget->setItem(row, 4, new QTableWidgetItem(rec.detailMessage));
+
+        QString detailText = rec.detailMessage;
+        if (detailText == QStringLiteral("Completed successfully") ||
+            detailText == QStringLiteral("正常完了") ||
+            detailText == QStringLiteral("正常終了")) {
+            detailText = tr("Completed successfully");
+        }
+        m_tableWidget->setItem(row, 4, new QTableWidgetItem(detailText));
     }
 
     m_tableWidget->setUpdatesEnabled(true);

@@ -58,11 +58,6 @@
         <translation>システム負荷が低下したため、バックアップを再開しました</translation>
     </message>
     <message>
-        <location filename="../src/core/BackupController.cpp" line="106" />
-        <source>Completed successfully</source>
-        <translation>正常完了</translation>
-    </message>
-    <message>
         <location filename="../src/core/BackupController.cpp" line="111" />
         <source>=== Backup Completed Successfully (Exit Code: %1) ===</source>
         <translation>=== バックアップ正常完了 (Exit Code: %1) ===</translation>
@@ -139,6 +134,11 @@
         <location filename="../src/ui/HistoryDialog.cpp" line="90" />
         <source>🔴 Failed</source>
         <translation>🔴 失敗</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/HistoryDialog.cpp" line="97" />
+        <source>Completed successfully</source>
+        <translation>正常完了</translation>
     </message>
 </context>
 <context>
@@ -249,49 +249,49 @@
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="242" />
-        <location filename="../src/ui/MainWindow.cpp" line="508" />
-        <location filename="../src/ui/MainWindow.cpp" line="541" />
+        <location filename="../src/ui/MainWindow.cpp" line="516" />
+        <location filename="../src/ui/MainWindow.cpp" line="549" />
         <source>▶ Resume</source>
         <translation>▶ 再開</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="244" />
-        <location filename="../src/ui/MainWindow.cpp" line="511" />
-        <location filename="../src/ui/MainWindow.cpp" line="529" />
-        <location filename="../src/ui/MainWindow.cpp" line="533" />
-        <location filename="../src/ui/MainWindow.cpp" line="553" />
+        <location filename="../src/ui/MainWindow.cpp" line="519" />
+        <location filename="../src/ui/MainWindow.cpp" line="537" />
+        <location filename="../src/ui/MainWindow.cpp" line="541" />
         <location filename="../src/ui/MainWindow.cpp" line="561" />
-        <location filename="../src/ui/MainWindow.cpp" line="610" />
+        <location filename="../src/ui/MainWindow.cpp" line="569" />
+        <location filename="../src/ui/MainWindow.cpp" line="618" />
         <source>⏸ Pause</source>
         <translation>⏸ 一時停止</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="249" />
-        <location filename="../src/ui/MainWindow.cpp" line="524" />
+        <location filename="../src/ui/MainWindow.cpp" line="532" />
         <source>Idle</source>
         <translation>待機中</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="252" />
-        <location filename="../src/ui/MainWindow.cpp" line="532" />
+        <location filename="../src/ui/MainWindow.cpp" line="540" />
         <source>Backup in progress...</source>
         <translation>バックアップ実行中...</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="255" />
-        <location filename="../src/ui/MainWindow.cpp" line="540" />
+        <location filename="../src/ui/MainWindow.cpp" line="548" />
         <source>Paused (High load or manual)</source>
         <translation>一時停止中 (高負荷または手動)</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="258" />
-        <location filename="../src/ui/MainWindow.cpp" line="548" />
+        <location filename="../src/ui/MainWindow.cpp" line="556" />
         <source>Completed</source>
         <translation>完了</translation>
     </message>
     <message>
         <location filename="../src/ui/MainWindow.cpp" line="261" />
-        <location filename="../src/ui/MainWindow.cpp" line="556" />
+        <location filename="../src/ui/MainWindow.cpp" line="564" />
         <source>Error occurred</source>
         <translation>エラー発生</translation>
     </message>
@@ -346,44 +346,44 @@
         <translation>毎週</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="467" />
+        <location filename="../src/ui/MainWindow.cpp" line="475" />
         <source>Confirm Delete</source>
         <translation>削除確認</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="467" />
+        <location filename="../src/ui/MainWindow.cpp" line="475" />
         <source>Delete profile "%1"?</source>
         <translation>プロファイル「%1」を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="480" />
+        <location filename="../src/ui/MainWindow.cpp" line="488" />
         <source>🟢 Auto-pause active (CPU &gt; %1%, Load &gt; %2)</source>
         <translation>🟢 自動一時停止有効 (CPU &gt; %1%, Load &gt; %2)</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="484" />
+        <location filename="../src/ui/MainWindow.cpp" line="492" />
         <source>⚪ Auto-pause OFF</source>
         <translation>⚪ 自動一時停止OFF</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="492" />
-        <location filename="../src/ui/MainWindow.cpp" line="617" />
-        <location filename="../src/ui/MainWindow.cpp" line="660" />
+        <location filename="../src/ui/MainWindow.cpp" line="500" />
+        <location filename="../src/ui/MainWindow.cpp" line="625" />
+        <location filename="../src/ui/MainWindow.cpp" line="668" />
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="492" />
+        <location filename="../src/ui/MainWindow.cpp" line="500" />
         <source>Please select a profile.</source>
         <translation>プロファイルを選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="614" />
+        <location filename="../src/ui/MainWindow.cpp" line="622" />
         <source>Backup Error</source>
         <translation>バックアップエラー</translation>
     </message>
     <message>
-        <location filename="../src/ui/MainWindow.cpp" line="660" />
+        <location filename="../src/ui/MainWindow.cpp" line="668" />
         <source>Failed to update autostart setting.</source>
         <translation>自動起動設定の更新に失敗しました。</translation>
     </message>

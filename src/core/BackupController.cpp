@@ -103,7 +103,7 @@ void BackupController::onRsyncFinished(int exitCode, bool success)
         rec.startDateTime = m_startDateTime.toString("yyyy-MM-dd HH:mm:ss");
         rec.endDateTime = endDateTime.toString("yyyy-MM-dd HH:mm:ss");
         rec.success = success;
-        rec.detailMessage = success ? tr("Completed successfully") : m_rsyncProcess.lastError();
+        rec.detailMessage = success ? QStringLiteral("Completed successfully") : m_rsyncProcess.lastError();
         m_historyManager->addRecord(rec);
     }
 
